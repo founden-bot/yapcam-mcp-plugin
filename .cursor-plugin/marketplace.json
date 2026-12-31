@@ -1,0 +1,17 @@
+{
+  "name": "yapcam",
+  "owner": {
+    "name": "YapCam",
+    "email": "hello@yapcam.cc"
+  },
+  "metadata": {
+    "description": "YapCam: voice-following teleprompter, WPM script timing, breath-paced formatting, SRT/VTT conversion, and Send-a-Script filming links for AI assistants."
+  },
+  "plugins": [
+    {
+      "name": "yapcam",
+      "source": "./",
+      "description": "Send video scripts straight to YapCam's voice-following teleprompter on web, iPhone, and iPad, time scripts across WPM paces, format drafts, convert SRT/VTT transcripts, and manage Web Pro via OAuth 2.1 remote MCP (13 tools)."
+    }
+  ]
+}
