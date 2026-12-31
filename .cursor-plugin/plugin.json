@@ -1,0 +1,26 @@
+{
+  "name": "yapcam",
+  "version": "1.2.0",
+  "description": "Send video scripts, speeches, and pitches straight from Cursor or Grok Bot to YapCam's voice-following teleprompter on web, iPhone, and iPad. Time scripts across WPM paces, format rough drafts into breath-paced lines, convert SRT/VTT transcripts, send scripts for others to film, and check your YapCam Web Pro plan.",
+  "author": {
+    "name": "YapCam (O-mega Enterprise, Inc.)",
+    "email": "hello@yapcam.cc"
+  },
+  "homepage": "https://yapcam.cc/assistants",
+  "repository": "https://github.com/founden-bot/yapcam-mcp-plugin",
+  "license": "MIT",
+  "keywords": [
+    "teleprompter",
+    "video script",
+    "autocue",
+    "voice following",
+    "creators",
+    "youtube",
+    "srt",
+    "wpm timer",
+    "mcp",
+    "cursor",
+    "grok"
+  ],
+  "logo": "assets/logo.svg"
+}
