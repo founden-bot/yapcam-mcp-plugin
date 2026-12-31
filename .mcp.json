@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "yapcam": {
+      "type": "http",
+      "url": "https://yapcam.cc/api/mcp/connect"
+    }
+  }
+}
