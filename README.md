@@ -43,3 +43,12 @@ When you add this plugin in Cursor or Grok Bot, click **Connect** to sign in or 
 - Privacy Policy: https://yapcam.cc/legal/privacy
 - Terms of Service: https://yapcam.cc/legal/terms
 - Support: https://yapcam.cc/support (`hello@yapcam.cc`)
+## January 2027 Browser Teleprompter & Web Pro (Zero App Store Install)
+
+Record straight in Chrome, Edge, Firefox, or Safari on Windows, Mac, Chromebook, or Linux with zero upload:
+
+- **YouTubers & weekly creators:** [Weekly Talking-Head Batch Studio](https://yapcam.cc/weekly-video?utm_source=github&utm_medium=readme&utm_campaign=jan2027_web_pro) (film 4 videos in one sitting with mid-take **Say again** mistake auto-cut and script-matched `.SRT`/`.VTT` captions).
+- **Founders, consultants & executive presenters:** [Client Update & Async Intro Studio](https://yapcam.cc/client-video?utm_source=github&utm_medium=readme&utm_campaign=jan2027_web_pro) (turn 3 to 5 bullets into eye-line cues with local lower-third name/role video branding).
+- **Educators & course teams:** [University & Course Teleprompter](https://yapcam.cc/education?utm_source=github&utm_medium=readme&utm_campaign=jan2027_web_pro) (PowerPoint speaker-notes import, floating window over Canvas/Panopto/Zoom, and self-serve 5-seat `$69/yr` or 15-seat `$149/yr` passes).
+- **Webinar hosts & sales teams:** [Floating Teleprompter over Zoom/Meet/Teams/Loom](https://yapcam.cc/floating-teleprompter?utm_source=github&utm_medium=readme&utm_campaign=jan2027_web_pro) and [Team Passes](https://yapcam.cc/teams?utm_source=github&utm_medium=readme&utm_campaign=jan2027_web_pro).
+- **Direct Stripe Web Pro:** Free to start (`15 min/week` Follow voice, `3` recordings/floating windows per week). Unlimited Web Pro starts with a **7-day free trial with no credit card required ($0 today)**, plus **25% off** your first payment through Jan 31, 2027 with `START2027` (`$4.49` first month, `$14.25` first year, `$36.75` lifetime, or `$7.49` once for Web Pro Voice) at [yapcam.cc/pricing#web-pro](https://yapcam.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=jan2027_web_pro#web-pro).
