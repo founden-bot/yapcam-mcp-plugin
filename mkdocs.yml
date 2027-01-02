@@ -1,0 +1,20 @@
+site_name: YapCam Creator & MCP Docs
+site_description: Voice-following browser, Mac, iPhone, and glass-rig teleprompter playbook for YouTube, podcast, course, and AI-assisted video creators in 2027.
+site_url: https://yapcam-teleprompter.readthedocs.io/en/latest/
+repo_url: https://github.com/founden-bot/yapcam-mcp-plugin
+docs_dir: rtd-docs
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+  features:
+    - navigation.instant
+    - navigation.sections
+    - content.code.copy
+nav:
+  - Quick Start (2027): index.md
+  - YouTube, Mac & Glass Rig Guide: youtube-and-gear.md
+  - Claude, Perplexity & Gemini MCP: ai-assistants-mcp.md
+  - Web Pro, Mac & 32-App One Pro: pricing-and-apps.md
