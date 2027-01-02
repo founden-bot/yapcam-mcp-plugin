@@ -1,0 +1,10 @@
+{
+  "name": "yapcam-teleprompter",
+  "version": "1.2.0",
+  "description": "Zero-auth remote MCP server for YapCam voice-following teleprompter and 37-app on-device iOS creator suite.",
+  "mcpServers": {
+    "yapcam": {
+      "httpUrl": "https://yapcam.cc/api/mcp"
+    }
+  }
+}
