@@ -1,4 +1,4 @@
-# YapCam Teleprompter MCP Plugin for Cursor & Grok Bot
+# YapCam Voice Teleprompter MCP Plugin & Agent Skill (Claude, Gemini CLI, Perplexity, Cursor & Grok Bot)
 
 [YapCam](https://yapcam.cc/assistants) is a voice-following teleprompter for web, iPhone, and iPad. This plugin connects Cursor, Grok Bot, and any OAuth 2.1 MCP client directly to YapCam's remote Streamable HTTP MCP server (`https://yapcam.cc/api/mcp/connect`).
 
@@ -59,3 +59,69 @@ Record straight in Chrome, Edge, Firefox, or Safari on Windows, Mac, Chromebook,
 - **Free Voice-Following Browser Teleprompter (instant start, zero install):** https://yapcam.cc/teleprompter?autostart=1&utm_source=github&utm_medium=readme&utm_campaign=jan2027_creator
 - **Zero-Auth Remote MCP (Claude, Perplexity, Gemini, Cursor, ChatGPT: 11 tools, v1.2.0):** `https://yapcam.cc/api/mcp` ([setup guide](https://yapcam.cc/assistants?utm_source=github&utm_medium=readme&utm_campaign=jan2027_creator))
 - **Web Pro & Educator/Team Passes (7-day free trial, no credit card required; `START2027` / `TEAM2027` 25% off):** https://yapcam.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=jan2027_creator
+
+
+## Connect Claude, Perplexity, Gemini CLI, Cursor & Grok Bot (Zero-Auth Remote MCP)
+
+YapCam exposes an open Streamable HTTP MCP server with 11 creator tools (send scripts to browser/iPhone teleprompter, two-language scripts, WPM script timing, breath-paced line formatting, SRT/VTT conversion, rehearsal cues, and team filming links):
+
+- **Zero-auth endpoint (Claude, Perplexity, Gemini CLI):** `https://yapcam.cc/api/mcp`
+- **OAuth 2.1 endpoint (Cursor, Grok Bot, account-linked sessions):** `https://yapcam.cc/api/mcp/connect`
+- **Discovery manifests:** [`/llms.txt`](https://yapcam.cc/llms.txt) · [`/.well-known/ai-catalog.json`](https://yapcam.cc/.well-known/ai-catalog.json) · [`/.well-known/mcp/server-card.json`](https://yapcam.cc/.well-known/mcp/server-card.json)
+
+**Claude Code (one command):**
+```bash
+claude mcp add --transport http yapcam https://yapcam.cc/api/mcp
+```
+
+**Gemini CLI (`~/.gemini/settings.json`):**
+```json
+{
+  "mcpServers": {
+    "yapcam": {
+      "httpUrl": "https://yapcam.cc/api/mcp"
+    }
+  }
+}
+```
+
+**Perplexity Pro / Max:** Settings -> Connectors -> Custom connector (Remote) -> URL `https://yapcam.cc/api/mcp` (no token required).
+
+Browser Web Pro (direct Stripe, 7-day no-card trial, code `START2027` for 25% off first payment): [yapcam.cc/pricing](https://yapcam.cc/pricing?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27).
+
+## On-Device iOS & iPad Creator Suite (37 Live Apps, 32 Unlocked by One Pro)
+
+Record with [YapCam](https://apps.apple.com/app/id6809358324?pt=128679637&ct=gh_mcp_jan27&mt=8) on iPhone, iPad, or Apple Silicon Mac (voice-following teleprompter in 33 languages, 4K 60fps, zero cloud uploads), then polish, caption, resize, and convert clips locally with YapCam's companion iOS suite. **One Pro subscription unlocks 32 live companion apps on the same device** (7-day free Yearly trial in 175 territories; redeem code `START2027` for 1 full month free on Yearly through Feb 28, 2027). Full catalog: [yapcam.cc/apps](https://yapcam.cc/apps?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27).
+
+### 13 Newly Live iOS Creator Apps (January 2027)
+
+| App | What it does (100% on-device) | One Pro | Links |
+| --- | --- | --- | --- |
+| **Yapscene** | Line learner & scene partner | Included | [App Store](https://apps.apple.com/app/id6853919642?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/self-tape?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapconv** | Convert video & fix HDR | Included | [App Store](https://apps.apple.com/app/id6854022592?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/mov-to-mp4?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapvoice** | Record voiceover & narration | Included | [App Store](https://apps.apple.com/app/id6854039894?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/voiceover-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yaptext** | Timed titles, hooks & callouts | Included | [App Store](https://apps.apple.com/app/id6854052754?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/add-text-to-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yaploop** | Repeat, Bounce & Crossfade | Included | [App Store](https://apps.apple.com/app/id6854082633?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/loop-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapflip** | Mirror, Turn 90° & Straighten | Included | [App Store](https://apps.apple.com/app/id6854103086?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/rotate-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yaplive** | Live Wallpaper & MP4 Converter | Included | [App Store](https://apps.apple.com/app/id6854112553?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/live-photo-to-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapmute** | Remove Audio & Silence Clips | Included | [App Store](https://apps.apple.com/app/id6854167015?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/mute-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapfit** | No Crop 9:16, 1:1 & 16:9 Fit | Included | [App Store](https://apps.apple.com/app/id6854178567?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/resize-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapsplit** | Cut Clips Into Equal Parts | Included | [App Store](https://apps.apple.com/app/id6854219049?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/split-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yappip** | Video Over Video & Reactions | Included | [App Store](https://apps.apple.com/app/id6854221609?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/picture-in-picture-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapsharp** | Sharpen, Denoise & 4K Upscale | Included | [App Store](https://apps.apple.com/app/id6854305177?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/enhance-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapsub** | Burn SRT & VTT Into Video | Included | [App Store](https://apps.apple.com/app/id6854319950?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/add-subtitles-to-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+
+### Top Live Companion Apps (Record, Stabilize, Caption, Blur & Trim)
+
+| App | What it does (100% on-device) | Links |
+| --- | --- | --- |
+| **Yapsteady** | Fix shaky video on-device | [App Store](https://apps.apple.com/app/id6852172370?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/stabilize-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yaptwin** | Dual cam: film both at once | [App Store](https://apps.apple.com/app/id6852051515?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/dual-camera?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yaptitle** | Add subtitles to your videos | [App Store](https://apps.apple.com/app/id6852001741?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/captions?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapclear** | Clean audio in any video | [App Store](https://apps.apple.com/app/id6852102180?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapspeed** | Slow Motion & Fast Timelapse | [App Store](https://apps.apple.com/app/id6852228086?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/video-speed?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapmask** | Remove & change BG on-device | [App Store](https://apps.apple.com/app/id6852159470?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/remove-video-background?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapscribe** | Video & Audio to Text Offline | [App Store](https://apps.apple.com/app/id6852201720?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/transcribe-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapshrink** | Shrink video size on-device | [App Store](https://apps.apple.com/app/id6852191596?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/compress-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yaptrim** | Cut Edges & Middle Offline | [App Store](https://apps.apple.com/app/id6852252003?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/trim-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+| **Yapblur** | Auto face track, mosaic, photo | [App Store](https://apps.apple.com/app/id6852143718?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/blur-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
