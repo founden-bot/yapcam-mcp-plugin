@@ -1,0 +1,28 @@
+# YapCam Teleprompter Creator & MCP Docs
+
+> Voice-following browser, Mac, iPhone, and beam-splitter glass teleprompter for YouTube creators, podcasters, educators, and AI-assisted script workflows.
+
+## Primary Web & Pro Links
+- Browser Teleprompter (zero signup): https://yapcam.cc/teleprompter
+- Floating Teleprompter (Zoom, Meet, OBS): https://yapcam.cc/floating-teleprompter
+- Bullet-Point Teleprompter: https://yapcam.cc/bullet-point-teleprompter
+- Weekly 4-Video Batch Studio: https://yapcam.cc/weekly-video
+- Web Pro Pricing (7-day card-free trial, code START2027 for 25% off): https://yapcam.cc/pricing
+- Mac Teleprompter: https://yapcam.cc/teleprompter-for/mac
+- All 32 One Pro iOS Creator Apps: https://yapcam.cc/apps
+
+## YouTube & Hardware Glass Rig Guides
+- Teleprompter Cost & Hardware Rig Comparison (Elgato, NEEWER, Desview, Glide Gear): https://yapcam.cc/teleprompter-cost
+- YouTube Talking-Head Teleprompter: https://yapcam.cc/teleprompter-for/youtube-videos
+- YouTube Shorts Teleprompter: https://yapcam.cc/teleprompter-for/youtube-shorts
+- Desview Rig Guide: https://yapcam.cc/teleprompter-app/desview
+- NEEWER Rig Guide: https://yapcam.cc/teleprompter-app/neewer
+- Elgato Prompter Guide: https://yapcam.cc/teleprompter-app/elgato
+- Glide Gear Rig Guide: https://yapcam.cc/teleprompter-app/glide-gear
+
+## Non-ChatGPT AI Assistant & MCP Endpoints
+- Remote Streamable HTTP MCP (11 zero-auth tools): https://yapcam.cc/api/mcp
+- OAuth 2.1 MCP Endpoint: https://yapcam.cc/api/mcp/connect
+- Assistant Integration Hub (Claude, Perplexity, Gemini, Cursor, OpenClaw): https://yapcam.cc/assistants
+- A2A Agent Card: https://yapcam.cc/.well-known/agent-card.json
+- Full Site llms.txt: https://yapcam.cc/llms.txt
