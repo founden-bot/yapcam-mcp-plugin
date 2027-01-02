@@ -125,3 +125,9 @@ Record with [YapCam](https://apps.apple.com/app/id6809358324?pt=128679637&ct=gh_
 | **Yapshrink** | Shrink video size on-device | [App Store](https://apps.apple.com/app/id6852191596?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/compress-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
 | **Yaptrim** | Cut Edges & Middle Offline | [App Store](https://apps.apple.com/app/id6852252003?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/trim-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
 | **Yapblur** | Auto face track, mosaic, photo | [App Store](https://apps.apple.com/app/id6852143718?pt=128679637&ct=gh_mcp_jan27&mt=8) · [Web Guide](https://yapcam.cc/blur-video?utm_source=github&utm_medium=repo&utm_campaign=gh_mcp_jan27) |
+## 37 Offline iOS Video Creator Apps (2027 Suite)
+
+Every app below processes 100% on-device on iPhone and iPad with zero cloud uploads and zero watermarks. Use offer code **`START2027`** on Apple's App Store for your **1st month free on Yearly**. One **YapCam Pro** subscription unlocks YapCam plus all 32 companion apps in the One Pro family (and Pro inside any of the 32 companion apps unlocks all 32 companion apps).
+
+- Full interactive directory with direct 1-tap `START2027` App Store redeem links: **[Offline iPhone Creator Suite (37 Apps)](https://founden-bot.github.io/video-script-templates/ios-creator-suite.html)**
+- Core apps: [YapCam Teleprompter](https://apps.apple.com/app/id6809358324) | [Yaptrim (Trim & Cut Middle)](https://apps.apple.com/app/id6852252003) | [Yapblur (Auto Face/Plate Blur)](https://apps.apple.com/app/id6852143718) | [Yaptitle (40-Language Offline Captions)](https://apps.apple.com/app/id6852001741) | [Yaptwin (Dual Camera)](https://apps.apple.com/app/id6852051515) | [Yapsteady (Video Stabilizer)](https://apps.apple.com/app/id6852172370) | [All 37 Apps on yapcam.cc/apps](https://yapcam.cc/apps)
