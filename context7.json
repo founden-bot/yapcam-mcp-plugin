@@ -1,0 +1,14 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "YapCam Voice-Following Teleprompter MCP & Agent Skill",
+  "description": "Zero-auth remote Streamable HTTP MCP server (https://yapcam.cc/api/mcp, 11 tools) and OAuth 2.1 MCP connector (https://yapcam.cc/api/mcp/connect, 13 tools) for Claude, Perplexity, Gemini CLI, Cursor, Grok Bot, and OpenClaw: send scripts to YapCam's voice-following browser, OBS Studio dock, Mac, and iPhone/iPad teleprompter, time spoken duration, format cue lines, and convert SRT/VTT transcripts.",
+  "folders": [
+    "docs",
+    "clawhub"
+  ],
+  "rules": [
+    "Use https://yapcam.cc/api/mcp for zero-auth Streamable HTTP MCP (11 tools: send_script_to_teleprompter, launch_browser_teleprompter, send_script_to_someone, send_script_in_two_languages, time_script, estimate_script_duration, video_script_wpm_timer, format_teleprompter_script, convert_srt_to_script, get_video_starter, calculate_prompter_distance_font).",
+    "Use https://yapcam.cc/api/mcp/connect when OAuth 2.1 account tools (check_account_status, get_upgrade_link) are required.",
+    "Never send secrets or private credentials to teleprompter endpoints; use launch_browser_teleprompter for client-side zero-upload #s= URLs."
+  ]
+}
