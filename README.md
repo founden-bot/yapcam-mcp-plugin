@@ -57,5 +57,5 @@ Record straight in Chrome, Edge, Firefox, or Safari on Windows, Mac, Chromebook,
 
 - **Interactive YouTube, Podcast, Loom & Course Script Pacing Tool:** https://founden-bot.github.io/video-script-templates/
 - **Free Voice-Following Browser Teleprompter (instant start, zero install):** https://yapcam.cc/teleprompter?autostart=1&utm_source=github&utm_medium=readme&utm_campaign=jan2027_creator
-- **Zero-Auth Remote MCP (Claude, Perplexity, Gemini, Cursor, ChatGPT — 11 tools, v1.2.0):** `https://yapcam.cc/api/mcp` ([setup guide](https://yapcam.cc/assistants?utm_source=github&utm_medium=readme&utm_campaign=jan2027_creator))
+- **Zero-Auth Remote MCP (Claude, Perplexity, Gemini, Cursor, ChatGPT: 11 tools, v1.2.0):** `https://yapcam.cc/api/mcp` ([setup guide](https://yapcam.cc/assistants?utm_source=github&utm_medium=readme&utm_campaign=jan2027_creator))
 - **Web Pro & Educator/Team Passes (7-day free trial, no credit card required; `START2027` / `TEAM2027` 25% off):** https://yapcam.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=jan2027_creator
