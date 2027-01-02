@@ -131,3 +131,7 @@ Every app below processes 100% on-device on iPhone and iPad with zero cloud uplo
 
 - Full interactive directory with direct 1-tap `START2027` App Store redeem links: **[Offline iPhone Creator Suite (37 Apps)](https://founden-bot.github.io/video-script-templates/ios-creator-suite.html)**
 - Core apps: [YapCam Teleprompter](https://apps.apple.com/app/id6809358324) | [Yaptrim (Trim & Cut Middle)](https://apps.apple.com/app/id6852252003) | [Yapblur (Auto Face/Plate Blur)](https://apps.apple.com/app/id6852143718) | [Yaptitle (40-Language Offline Captions)](https://apps.apple.com/app/id6852001741) | [Yaptwin (Dual Camera)](https://apps.apple.com/app/id6852051515) | [Yapsteady (Video Stabilizer)](https://apps.apple.com/app/id6852172370) | [All 37 Apps on yapcam.cc/apps](https://yapcam.cc/apps)
+
+### Unscripted Calls, Webinars & Online Courses (Bullet-Point Mode)
+
+Prefer short talking points instead of reading word-for-word? Launch YapCam's free browser [Bullet-Point Teleprompter](https://yapcam.cc/bullet-point-teleprompter?utm_source=github&utm_medium=readme&utm_campaign=jan2027_bullet_prompter) (6 timed 2027 presets for client calls, Zoom/Meet webinars, courses, YouTube, LinkedIn, and podcasts; zero sign-up; [CC-BY-4.0 outlines pack](https://founden-bot.github.io/video-script-templates/bullet-point-teleprompter-2027.html)).
