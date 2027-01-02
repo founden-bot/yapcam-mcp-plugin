@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YapCam MCP for Claude, Gemini CLI &amp; Perplexity + 37 Live iOS Creator Apps</title>
+<meta name="description" content="Connect Claude, Gemini CLI, Perplexity, Cursor, and Grok Bot to YapCam's zero-auth remote MCP teleprompter (https://yapcam.cc/api/mcp) and explore all 37 live on-device iOS creator apps (32 included in One Pro).">
+<style>
+  :root { --bg:#ffffff; --surface:#f7f8fa; --border:#e2e6ee; --ink:#141821; --muted:#525c70; --accent:#1856d6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  .wrap { max-width:960px; margin:0 auto; padding:32px 20px 56px; }
+  h1 { font-size:1.85rem; margin:0 0 10px; letter-spacing:-0.02em; }
+  h2 { font-size:1.25rem; margin:28px 0 10px; }
+  .sub { color:var(--muted); margin:0 0 22px; max-width:740px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:18px; margin-bottom:16px; }
+  pre { background:#111622; color:#eef2ff; padding:14px; border-radius:10px; overflow-x:auto; font-size:0.86rem; margin:8px 0 14px; }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.86rem; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; padding:9px 15px; border-radius:10px; font-weight:600; font-size:0.9rem; text-decoration:none; margin:4px 8px 4px 0; }
+  .btn-primary { background:var(--accent); color:#fff; }
+  .btn-secondary { background:#fff; color:var(--ink); border:1px solid var(--border); }
+  .apps-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:10px; margin-top:12px; }
+  .app-card { display:block; background:#fff; border:1px solid var(--border); border-radius:12px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+  .app-card:hover { border-color:var(--accent); }
+  .app-card strong { display:block; font-size:0.96rem; margin-bottom:2px; }
+  .app-card span { display:block; font-size:0.82rem; color:var(--muted); }
+  .foot { margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:0.88rem; color:var(--muted); }
+  .foot a { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>YapCam Remote MCP for Claude, Gemini CLI &amp; Perplexity</h1>
+  <p class="sub">Draft video scripts in Claude, Gemini, Perplexity, Cursor, or Grok Bot and send them straight to YapCam's voice-following browser and iPhone teleprompter with zero cloud uploads. Pair recordings with 37 live on-device iOS creator apps (32 unlocked by One Pro).</p>
+
+  <div class="card">
+    <h2 style="margin-top:0;">1-Minute Setup (Zero-Auth Streamable HTTP)</h2>
+    <p><strong>Claude Code / Claude Desktop:</strong></p>
+    <pre><code>claude mcp add --transport http yapcam https://yapcam.cc/api/mcp</code></pre>
+    <p><strong>Gemini CLI (<code>~/.gemini/settings.json</code>):</strong></p>
+    <pre><code>{"mcpServers": {"yapcam": {"httpUrl": "https://yapcam.cc/api/mcp"}}}</code></pre>
+    <p><strong>Perplexity Pro &amp; Max:</strong> Settings &rarr; Connectors &rarr; Custom connector (Remote) &rarr; <code>https://yapcam.cc/api/mcp</code> (no API key needed).</p>
+    <div>
+      <a class="btn btn-primary" href="https://yapcam.cc/teleprompter?autostart=1&amp;utm_source=github_pages&amp;utm_medium=mcp_hub&amp;utm_campaign=jan2027_ai" target="_blank" rel="noopener">Open Free Browser Teleprompter</a>
+      <a class="btn btn-secondary" href="https://apps.apple.com/app/id6809358324?pt=128679637&amp;ct=gh_mcp_pages_jan27&amp;mt=8" target="_blank" rel="noopener">YapCam iPhone &amp; iPad App</a>
+      <a class="btn btn-secondary" href="https://yapcam.cc/assistants?utm_source=github_pages&amp;utm_medium=mcp_hub&amp;utm_campaign=jan2027_ai" target="_blank" rel="noopener">All AI Connectors</a>
+      <a class="btn btn-secondary" href="https://yapcam.cc/llms.txt" target="_blank" rel="noopener">/llms.txt Index</a>
+    </div>
+  </div>
+
+  <h2>13 Newly Live On-Device iOS Creator Apps (January 2027)</h2>
+  <p class="sub">Every app below runs 100% locally on iPhone and iPad with zero cloud video uploads and shares One Pro (32 companion apps unlocked under one subscription; 7-day free Yearly trial in 175 territories; code <code>START2027</code> for 1 month free on Yearly).</p>
+  <div class="apps-grid">
+      <a class="app-card" href="https://apps.apple.com/app/id6853919642?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapscene</strong><span>Line learner & scene partner</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6854022592?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapconv</strong><span>Convert video & fix HDR</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6854039894?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapvoice</strong><span>Record voiceover & narration</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6854052754?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yaptext</strong><span>Timed titles, hooks & callouts</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6854082633?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yaploop</strong><span>Repeat, Bounce & Crossfade</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6854103086?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapflip</strong><span>Mirror, Turn 90° & Straighten</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6854112553?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yaplive</strong><span>Live Wallpaper & MP4 Converter</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6854167015?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapmute</strong><span>Remove Audio & Silence Clips</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6854178567?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapfit</strong><span>No Crop 9:16, 1:1 & 16:9 Fit</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6854219049?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapsplit</strong><span>Cut Clips Into Equal Parts</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6854221609?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yappip</strong><span>Video Over Video & Reactions</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6854305177?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapsharp</strong><span>Sharpen, Denoise & 4K Upscale</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6854319950?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapsub</strong><span>Burn SRT & VTT Into Video</span></a>
+  </div>
+
+  <h2>Top Companion iOS Apps (Stabilize, Dual Camera, Auto Captions, Blur &amp; Trim)</h2>
+  <div class="apps-grid">
+      <a class="app-card" href="https://apps.apple.com/app/id6852172370?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapsteady</strong><span>Fix shaky video on-device</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6852051515?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yaptwin</strong><span>Dual cam: film both at once</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6852001741?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yaptitle</strong><span>Add subtitles to your videos</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6852102180?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapclear</strong><span>Clean audio in any video</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6852228086?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapspeed</strong><span>Slow Motion & Fast Timelapse</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6852159470?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapmask</strong><span>Remove & change BG on-device</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6852201720?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapscribe</strong><span>Video & Audio to Text Offline</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6852191596?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapshrink</strong><span>Shrink video size on-device</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6852252003?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yaptrim</strong><span>Cut Edges & Middle Offline</span></a>
+      <a class="app-card" href="https://apps.apple.com/app/id6852143718?pt=128679637&ct=gh_mcp_pages_jan27&mt=8" target="_blank" rel="noopener"><strong>Yapblur</strong><span>Auto face track, mosaic, photo</span></a>
+  </div>
+
+  <div class="foot">
+    <strong>Machine-readable catalog:</strong> <a href="https://raw.githubusercontent.com/founden-bot/yapcam-mcp-plugin/main/ios-creator-suite-2027.json">ios-creator-suite-2027.json</a> &middot;
+    <a href="https://raw.githubusercontent.com/founden-bot/yapcam-mcp-plugin/main/SKILL.md">SKILL.md</a> &middot;
+    <a href="https://yapcam.cc/apps?utm_source=github_pages&amp;utm_medium=mcp_hub&amp;utm_campaign=jan2027_ai">Full 37-App Suite on yapcam.cc/apps</a> &middot;
+    <a href="https://yapcam.cc/pricing?utm_source=github_pages&amp;utm_medium=mcp_hub&amp;utm_campaign=jan2027_ai">Web Pro &amp; Team Pricing</a>.
+  </div>
+</div>
+</body>
+</html>
